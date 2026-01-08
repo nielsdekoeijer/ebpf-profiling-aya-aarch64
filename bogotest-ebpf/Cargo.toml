@@ -1,0 +1,17 @@
+[package]
+name = "bogotest-ebpf"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+bogotest-common = { path = "../bogotest-common" }
+
+aya-ebpf = { workspace = true }
+aya-log-ebpf = { workspace = true }
+
+[build-dependencies]
+which = { workspace = true }
+
+[[bin]]
+name = "bogotest"
+path = "src/main.rs"
